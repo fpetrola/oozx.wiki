@@ -37,7 +37,7 @@ One file, `pom.xml`. The last block is the part that matters: it is what makes t
   <name>Lamps</name>
 
   <properties>
-    <oozx>0.1.4</oozx>
+    <oozx>0.1.5</oozx>
     <crystal>0.1.5</crystal>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
@@ -265,7 +265,7 @@ Start the desk. *Lamps* is under `Emulator → Equipment`, among the peripherals
 
 ## 6. Light them
 
-1. `Emulator → New Emulator`, and `Emulator → Equipment → Lamps`.
+1. `Emulator → New Machine`, and `Emulator → Equipment → Lamps`.
 2. Drag the Lamps window against the machine's.
 3. On the Spectrum, type `OUT 255,170` and Enter. `OUT` is on the O key in extended mode: on your keyboard,
    Tab and then Ctrl+O.
@@ -279,6 +279,8 @@ in.
 - **Bring a ROM**, a drive, a sound: the peripherals that ship are the worked examples, one small module
   each, in [oozx-plugins](https://github.com/fpetrola/oozx-plugins) under `devices/`. The ZXMMC is the
   smallest, the Kempston Mouse is the one closest to this.
+- **Keep what it holds across a session.** A peripheral never saves itself; a mapping does it.
+  → [A file format is a table](A-file-format-is-a-table)
 - **Something that is not a peripheral**: a tool, a machine, a file format, a way of drawing the picture.
   Every way in there is, is on [Plugins](Plugins).
 
